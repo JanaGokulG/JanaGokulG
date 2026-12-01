@@ -18,6 +18,9 @@
 </p>
 
 <p align="center">
+  <a href="https://janagokulg.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-14B8A6?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/janagokulg">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -37,6 +40,7 @@
 | **Year** | Third year, CGPA 8.80 |
 | **Focus areas** | Full-stack development, Machine Learning, Linux system programming |
 | **Primary languages** | Python, Java, C, JavaScript, C++ |
+| **Portfolio** | [janagokulg.vercel.app](https://janagokulg.vercel.app/) |
 | **Open to** | Internships and opportunities in software development and AI/ML |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" />
@@ -121,6 +125,9 @@ class JanaGokul:
 ## Let's Connect
 
 <p align="center">
+  <a href="https://janagokulg.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-14B8A6?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
   <a href="mailto:janagokul2007@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
