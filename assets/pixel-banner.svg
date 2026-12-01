@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" shape-rendering="crispEdges">
+  <rect width="800" height="220" fill="#0b1020"/>
+
+  <!-- twinkling stars -->
+  <rect x="60" y="30" width="4" height="4" fill="#fff"><animate attributeName="opacity" values="1;0.1;1" dur="2s" repeatCount="indefinite"/></rect>
+  <rect x="180" y="70" width="4" height="4" fill="#14B8A6"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.6s" repeatCount="indefinite"/></rect>
+  <rect x="320" y="24" width="4" height="4" fill="#fff"><animate attributeName="opacity" values="1;0.1;1" dur="2.4s" repeatCount="indefinite"/></rect>
+  <rect x="470" y="60" width="4" height="4" fill="#0A66C2"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.9s" repeatCount="indefinite"/></rect>
+  <rect x="600" y="28" width="4" height="4" fill="#fff"><animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite"/></rect>
+  <rect x="720" y="80" width="4" height="4" fill="#14B8A6"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.7s" repeatCount="indefinite"/></rect>
+
+  <!-- title -->
+  <text x="400" y="62" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#14B8A6">&gt; LOADING JANA.EXE</text>
+
+  <!-- loading bar -->
+  <rect x="250" y="82" width="300" height="16" fill="none" stroke="#0A66C2" stroke-width="4"/>
+  <rect x="254" y="86" width="0" height="8" fill="#14B8A6">
+    <animate attributeName="width" values="0;292;292;0" keyTimes="0;0.7;0.9;1" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="400" y="122" text-anchor="middle" font-family="monospace" font-size="14" fill="#9ca3af">Python | MERN | PyTorch | Linux<tspan fill="#14B8A6">_</tspan></text>
+
+  <!-- ground -->
+  <rect x="0" y="180" width="800" height="8" fill="#0A66C2"/>
+  <rect x="0" y="188" width="800" height="32" fill="#111a33"/>
+  <g fill="#1e2a52">
+    <rect x="40" y="196" width="24" height="8"/><rect x="200" y="204" width="32" height="8"/>
+    <rect x="380" y="196" width="24" height="8"/><rect x="560" y="204" width="32" height="8"/>
+    <rect x="720" y="196" width="24" height="8"/>
+  </g>
+
+  <!-- pixel developer (jumps over the bug) -->
+  <g transform="translate(100,132)">
+    <animateTransform attributeName="transform" type="translate"
+      values="100 132;100 132;100 88;100 132;100 132"
+      keyTimes="0;0.72;0.83;0.94;1" dur="3s" repeatCount="indefinite"/>
+    <rect x="6" y="0" width="24" height="6" fill="#3b2a20"/>
+    <rect x="6" y="6" width="24" height="12" fill="#f1c27d"/>
+    <rect x="12" y="9" width="3" height="3" fill="#111"/>
+    <rect x="22" y="9" width="3" height="3" fill="#111"/>
+    <rect x="6" y="18" width="24" height="18" fill="#0A66C2"/>
+    <rect x="0" y="20" width="6" height="12" fill="#0A66C2"/>
+    <rect x="30" y="20" width="6" height="12" fill="#0A66C2"/>
+    <rect x="6" y="36" width="9" height="12" fill="#1f2937"/>
+    <rect x="21" y="36" width="9" height="12" fill="#1f2937"/>
+  </g>
+
+  <!-- bug obstacle -->
+  <g>
+    <rect y="156" width="24" height="24" fill="#ef4444">
+      <animate attributeName="x" values="800;-30" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect y="162" width="4" height="4" fill="#fff">
+      <animate attributeName="x" values="806;-24" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect y="162" width="4" height="4" fill="#fff">
+      <animate attributeName="x" values="816;-14" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
