@@ -140,7 +140,11 @@ class JanaGokul:
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JanaGokulG&theme=radical&hide_border=true" alt="GitHub streak stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JanaGokulG/JanaGokulG/pacman-output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JanaGokulG/JanaGokulG/pacman-output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man eating my GitHub contributions" src="https://raw.githubusercontent.com/JanaGokulG/JanaGokulG/pacman-output/pacman-contribution-graph.svg" width="100%" />
+  </picture>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" />
